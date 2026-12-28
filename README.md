@@ -23,8 +23,6 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=EliasVicencio&label=VISITAS%20AL%20PERFIL&color=0891b2&style=flat-square"/>
-
 </div>
 
 <!-- ==================== ABOUT ME ==================== -->
